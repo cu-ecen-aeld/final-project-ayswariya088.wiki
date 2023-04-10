@@ -25,5 +25,7 @@ I will use buildroot as the target build system.
 - [RPi hardware support](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support) 
 - [RPi hardware hints](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints)
 # Source Code Organization
-
+Buildroot Repository will be hosted at [Buildroot code](https://github.com/cu-ecen-aeld/final-project-ayswariya088)
+Application code will be hosted at [Application code](https://github.com/ayswariya088/final-project-assignment-ayswariyakannan)
 # Schedule Page
+Click here for [Schedule](https://github.com/users/ayswariya088/projects/2/views/1?groupedBy%5BcolumnId%5D=39090256)
