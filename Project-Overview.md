@@ -11,9 +11,17 @@ I will use buildroot as the target build system.
 2. TMP 102 Temperature Sensor 
 - will buy myself
 # Open Source Projects Used
-1. [Libgiod for LED](ttps://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/)
+1. [Libgiod for LED](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/)
+2. [I2C Example](https://github.com/shenki/linux-i2c-example/blob/master/i2c_example.c)
+3. [I2C for Rpi](https://embetronicx.com/tutorials/linux/device-drivers/i2c-bus-driver-dummy-linux-device-driver-using-raspberry-pi/)
 # Previously Discussed Content
+- Buildroot implementation to build custom Linux Image (Assignments -4 onwards)
+- Linux Device Drivers (Assignments-7 onwards)
 # New Content
+1. Buildroot configuration on Raspberry Pi 3
+2. I2C- implementing serial communication protocol on buildroot.
+3. GPIO configuration on buildroot.
 # Shared Material
+- [Rpi hardware support](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support) 
 # Source Code Organization
 # Schedule Page
