@@ -1,6 +1,6 @@
 # Industrial Temperature Monitoring and Control System
 # Overview
-The project aims to prototype a temperature monitoring and control system for industrial applications based on real-time data from the temperature sensor. In an industrial environment, it's highly critical to maintain precise temperatures especially if it has high-voltage devices like VFDs, APFCs, generators etc. The temperature is measured using TMP102 (I2C) sensor. The main processor-RaspberryPi3 is configured with a kernel image generated using build root and is interfaced with LED to indicate the load status. This proposed temperature control system provides temperature information through the console(monitor). Based on the threshold set, the load(i.e Air conditioner) can be turned off/on. 
+The project aims to prototype a temperature monitoring and control system for industrial applications based on real-time data from the temperature sensor. In an industrial environment, it's highly critical to maintain precise temperature especially if it has high-voltage devices like VFDs, APFCs, generators etc. The temperature is measured using TMP102 (I2C) sensor. The main processor-RaspberryPi3 is configured with a kernel image generated using build root and is interfaced with LED to indicate the load status. This proposed temperature control system provides temperature information through the console(monitor). Based on the threshold set, the load(i.e Air conditioner) can be turned off/on. 
 # Block Diagram
 ![image](https://user-images.githubusercontent.com/112114712/230801613-453609b7-662e-4bfd-89bd-9e0b235704fb.png)
 # Target Build System
@@ -15,8 +15,8 @@ I will use buildroot as the target build system.
 2. [I2C Example](https://github.com/shenki/linux-i2c-example/blob/master/i2c_example.c)
 3. [I2C for RPi](https://embetronicx.com/tutorials/linux/device-drivers/i2c-bus-driver-dummy-linux-device-driver-using-raspberry-pi/)
 # Previously Discussed Content
-- Buildroot implementation to build custom Linux Image (Assignments -4 onwards)
-- Linux Device Drivers (Assignments-7 onwards)
+- Buildroot implementation to build custom Linux image (Assignments - 4, 5, 7, 8 and 9)
+- Linux Device Drivers (Assignments- 7, 8 and 9)
 # New Content
 1. Buildroot configuration on Raspberry Pi 3
 2. I2C- implementing serial communication protocol on buildroot.
