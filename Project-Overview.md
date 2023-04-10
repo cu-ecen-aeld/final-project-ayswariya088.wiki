@@ -1,6 +1,13 @@
 # Industrial Temperature Monitoring and Control System
 # Overview
 The project aims to prototype a temperature monitoring and control system for industrial applications based on real-time data from the temperature sensor. In an industrial environment, it's highly critical to maintain precise temperature especially if it has high-voltage devices like VFDs, APFCs, generators etc. The temperature is measured using TMP102 (I2C) sensor. The main processor-RaspberryPi3 is configured with a kernel image generated using build root and is interfaced with LED to indicate the load status. This proposed temperature control system provides temperature information through the console(monitor). Based on the threshold set, the load(i.e Air conditioner) can be turned off/on. 
+## Goals
+- Creating custom embedded Linux image using buildroot in raspberry pi-3
+- Interfacing Tmp102 sensor using I2C for temperature data.
+-Integrating I2C driver for the above.
+- Interfacing LED with RPi-3 on buildroot using GPIO driver
+## Motivation
+Main motivation is to implement embedded Linux image using buildroot in the hardware RPi-3. Also, it gives the opportunity to learn about GPIO and I2C drivers. The idea behind the project was the criticality of temperature in industrial areas, especially in VFDs, where there is a chance of fire if the temperature is not monitored properly. 
 # Block Diagram
 ![image](https://user-images.githubusercontent.com/112114712/230801613-453609b7-662e-4bfd-89bd-9e0b235704fb.png)
 # Target Build System
