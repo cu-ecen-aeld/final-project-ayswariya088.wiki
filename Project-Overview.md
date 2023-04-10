@@ -13,7 +13,7 @@ I will use buildroot as the target build system.
 # Open Source Projects Used
 1. [Libgiod for LED](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/)
 2. [I2C Example](https://github.com/shenki/linux-i2c-example/blob/master/i2c_example.c)
-3. [I2C for Rpi](https://embetronicx.com/tutorials/linux/device-drivers/i2c-bus-driver-dummy-linux-device-driver-using-raspberry-pi/)
+3. [I2C for RPi](https://embetronicx.com/tutorials/linux/device-drivers/i2c-bus-driver-dummy-linux-device-driver-using-raspberry-pi/)
 # Previously Discussed Content
 - Buildroot implementation to build custom Linux Image (Assignments -4 onwards)
 - Linux Device Drivers (Assignments-7 onwards)
@@ -22,6 +22,8 @@ I will use buildroot as the target build system.
 2. I2C- implementing serial communication protocol on buildroot.
 3. GPIO configuration on buildroot.
 # Shared Material
-- [Rpi hardware support](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support) 
+- [RPi hardware support](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support) 
+- [RPi hardware hints](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints)
 # Source Code Organization
+
 # Schedule Page
