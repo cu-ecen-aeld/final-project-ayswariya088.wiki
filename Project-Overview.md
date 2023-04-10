@@ -11,7 +11,7 @@ I will use buildroot as the target build system.
 2. TMP 102 Temperature Sensor 
 - will buy myself
 # Open Source Projects Used
-1. [Libgiod for LED](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git)https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/)
+1. [Libgiod for LED](ttps://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/)
 # Previously Discussed Content
 # New Content
 # Shared Material
