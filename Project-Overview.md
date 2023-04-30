@@ -10,7 +10,7 @@ The project aims to prototype a temperature monitoring and control system for in
 ## Motivation
 Main motivation is to implement embedded Linux image using buildroot in the hardware RPi-3. Also, it gives the opportunity to learn about GPIO and I2C drivers. The idea behind the project was the criticality of temperature in industrial areas, especially in VFDs, where there is a chance of fire if the temperature is not monitored properly. 
 # Block Diagram
-![image](https://user-images.githubusercontent.com/112114712/230801613-453609b7-662e-4bfd-89bd-9e0b235704fb.png)
+![image](https://user-images.githubusercontent.com/112114712/235380880-5847917e-f166-4a86-b77d-1e3a57d3dcf5.png)
 # Target Build System
 I will use buildroot as the target build system.
 # Hardware Platform
