@@ -21,7 +21,7 @@ I will use buildroot as the target build system.
 # Open Source Projects Used
 1. [Libgiod for LED](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/)
 2. [I2C Example](https://github.com/shenki/linux-i2c-example/blob/master/i2c_example.c)
-3. [I2C for RPi](https://embetronicx.com/tutorials/linux/device-drivers/i2c-bus-driver-dummy-linux-device-driver-using-raspberry-pi/)
+3. [I2C for RPi](https://elixir.bootlin.com/linux/latest/source/include/linux/i2c.h)
 # Previously Discussed Content
 - Buildroot implementation to build custom Linux image (Assignments - 4, 5, 7, 8 and 9)
 - Linux Device Drivers (Assignments- 7, 8 and 9)
