@@ -29,7 +29,7 @@ I will use buildroot as the target build system.
 1. Buildroot configuration on Raspberry Pi 3
 2. I2C- implementing serial communication protocol on buildroot.
 3. GPIO configuration on buildroot.
-3. Building a webserver based on Apache
+3. Building a Apache webserver
 # Shared Material
 - [RPi hardware support](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support) 
 - [RPi hardware hints](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints)
