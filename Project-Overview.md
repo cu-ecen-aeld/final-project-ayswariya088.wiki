@@ -33,6 +33,9 @@ I will use buildroot as the target build system.
 # Shared Material
 - [RPi hardware support](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support) 
 - [RPi hardware hints](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints)
+- [WIFI setup](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Wifi-Configuration)
+- [GPIO test using pigpio library](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/pigpio-library-and-GPIO-Fault-detection)
+- [using Libgpiod](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Libgpiod-as-a-replacement-of-WiringPi)
 # Source Code Organization
 - Buildroot Repository will be hosted at [Buildroot code](https://github.com/cu-ecen-aeld/final-project-ayswariya088)
 - Application code will be hosted at [Application code](https://github.com/ayswariya088/final-project-assignment-ayswariyakannan)
