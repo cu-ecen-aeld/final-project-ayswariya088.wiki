@@ -1,11 +1,12 @@
 # Industrial Temperature Monitoring and Control System
 # Overview
-The project aims to prototype a temperature monitoring and control system for industrial applications based on real-time data from the temperature sensor. In an industrial environment, it's highly critical to maintain precise temperature especially if it has high-voltage devices like VFDs, APFCs, generators etc. The temperature is measured using TMP102 (I2C) sensor. The main processor-RaspberryPi3 is configured with a kernel image generated using build root and is interfaced with LED to indicate the load status. This proposed temperature control system provides temperature information through the console(monitor). Based on the threshold set, the load(i.e Air conditioner/heater) can be turned off/on. 
+The project aims to prototype a temperature monitoring and control system for industrial applications based on real-time data from the temperature sensor. In an industrial environment, it's highly critical to maintain precise temperature especially if it has high-voltage devices like VFDs, APFCs, generators etc. The temperature is measured using TMP102 (I2C) sensor. The main processor-RaspberryPi3 is configured with a kernel image generated using build root and is interfaced with LED to indicate the load status. This proposed temperature control system provides temperature information through the console(monitor). Based on the threshold set, the load(i.e Air conditioner/heater) can be turned off/on. In order to view the data collected, I will be using an Apache-based web server.
 ## Goals
-- Creating custom embedded Linux image using buildroot in raspberry pi-3
+- Creating custom embedded Linux image using build root in raspberry pi-3
 - Interfacing Tmp102 sensor using I2C for temperature data.
 -Integrating I2C driver for the above.
 - Interfacing LED with RPi-3 on buildroot using GPIO driver
+- Building an Apache web server to display the data collected
 ## Motivation
 Main motivation is to implement embedded Linux image using buildroot in the hardware RPi-3. Also, it gives the opportunity to learn about GPIO and I2C drivers. The idea behind the project was the criticality of temperature in industrial areas, especially in VFDs, where there is a chance of fire if the temperature is not monitored properly. 
 # Block Diagram
@@ -28,6 +29,7 @@ I will use buildroot as the target build system.
 1. Buildroot configuration on Raspberry Pi 3
 2. I2C- implementing serial communication protocol on buildroot.
 3. GPIO configuration on buildroot.
+3. Building a webserver based on Apache
 # Shared Material
 - [RPi hardware support](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support) 
 - [RPi hardware hints](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints)
