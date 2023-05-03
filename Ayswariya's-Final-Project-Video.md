@@ -4,7 +4,7 @@ The project aims to prototype a temperature monitoring and control system for in
 My project is based on RaspberryPi3, configured with a kernel image generated using build root. I have utilized an I2C-based temperature sensor TMP102 to collect real-time temperature data. I had to integrate this I2C-based sensor into the build root image, and for that, I have included necessary i2c handling packages and drivers. Based on the threshold temperature of 25 degrees C, I have to control the Air Conditioner to turn it on when the temperature exceeds that limit. In the project, LED is interfaced with GPIO configuration to indicate the load. All temperature data collected is stored in a local file and the same information can be displayed through the console(monitor).To make the data logging more accessible for users, I have designed an Apache based web server which can display the data logged inside the file.
 
 # Video Outline
-Click here to see the demo video
+Click here to see the [demo video](https://drive.google.com/file/d/1M_GSOr4nBW5mQvIvHt0If_r-MBWoKdPR/view?usp=share_link)
 The video demonstrates:
 - Project overview
 - Buildroot Setup for the RPi3
