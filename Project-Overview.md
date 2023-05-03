@@ -42,3 +42,4 @@ I will use buildroot as the target build system.
 # Schedule Page
 Click here for [Schedule](https://github.com/users/ayswariya088/projects/2/views/1?groupedBy%5BcolumnId%5D=39090256)
 # Student Video Demos
+Click here for [Final Project Video wiki page](https://github.com/cu-ecen-aeld/final-project-ayswariya088/wiki/Ayswariya's-Final-Project-Video) 
