@@ -14,4 +14,10 @@ The video demonstrates:
 - Integrating Apache-based web server 
 - Combined Application code and functional demo
 # Challenges
+Various challenges and learning happened while doing the projects. Major challenges are :
+- Buildroot setup: While setting up build root, I came across merge conflicts and was not able to test by running QEMU. I resolved the merge conflict that occurred with the README file and had to change the defconfig file with raspberrypi3_64_defconfig to use the QEMU.
+- Data logging with a temperature sensor: I wanted to save the data collected from the temperature sensor to a local file. It was a challenge, to figure out how to integrate it with the image, finally, I figured out the issue was with the path given.
+- GPIO configuration: For testing GPIO I used a sample gpiotest.sh script, it was written for bash shell, I had it modified to shell script since bash wasn't enabled in my image. 
+- Apache server: I wanted to create a web server for my project so that data can be displayed. Using the NGINX server was a good option, but I wanted to do something different, so I chose the Apache web server. It was challenging to figure out how I can open my txt file through the server. I resolved it by using PHP scripting and Integrating the necessary packages. The steps taken are given [here](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Adding-a-web-server-to-your-Buildroot-project).
+
 # Lessons Learned
