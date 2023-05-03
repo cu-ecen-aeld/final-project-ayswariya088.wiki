@@ -21,3 +21,10 @@ Various challenges and learning happened while doing the projects. Major challen
 - Apache server: I wanted to create a web server for my project so that data can be displayed. Using the NGINX server was a good option, but I wanted to do something different, so I chose the Apache web server. It was challenging to figure out how I can open my txt file through the server. I resolved it by using PHP scripting and Integrating the necessary packages. The steps taken are given [here](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Adding-a-web-server-to-your-Buildroot-project).
 
 # Lessons Learned
+- how to setup build root image in a hardware platform like RPi3
+- how to integrate I2C-based sensors to buildroot image
+- how to log data to a text file and use rootfs_overlay for adding the startup scripts
+- how the application code for the temperature sensor can be included in the image using external packages
+- Wi-Fi setup in the Rpi
+- GPIO configuration using libgpiod library and testing them
+- Building Apache web server
